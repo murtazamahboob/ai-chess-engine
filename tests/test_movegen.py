@@ -93,8 +93,9 @@ def test_insufficient_material_draw():
 
 def test_threefold_repetition_draw():
     board = Board()
-    for uci in ("g1f3", "g8f6", "f3g1", "f6g8"):
-        board.make_move(find_move(board, uci))
+    for _ in range(2):
+        for uci in ("g1f3", "g8f6", "f3g1", "f6g8"):
+            board.make_move(find_move(board, uci))
     assert game_result(board) == "1/2-1/2"
 
 
