@@ -1,0 +1,3 @@
+# Runtime: Python standard library only — nothing to install.
+# Install the test dependency with:  pip install -r requirements.txt
+pytest==9.2.0
